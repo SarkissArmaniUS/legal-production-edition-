@@ -14,6 +14,12 @@
 - **FR** — Publié à des fins de portfolio et d'évaluation avec l'accord du cabinet. Le code et le contenu peuvent être **consultés** (par exemple par des employeurs ou clients potentiels). Toute copie, redistribution ou réutilisation commerciale requiert l'autorisation écrite préalable de l'auteur. Voir [LICENSE](./LICENSE).
 - **DE** — Zu Portfolio- und Bewertungszwecken mit Zustimmung der Kanzlei veröffentlicht. Code und Inhalte dürfen **eingesehen** werden (z. B. von potenziellen Arbeitgebern oder Kunden). Kopieren, Weitergabe oder kommerzielle Wiederverwendung bedürfen der vorherigen schriftlichen Genehmigung des Autors. Siehe [LICENSE](./LICENSE).
 
+## Original project / Projet d'origine / Originalprojekt
+
+- **EN** — This demo is an anonymised clone of the production website [orden.in.ua](https://orden.in.ua), built by the author for the law firm. Content, names, contacts and structure details were replaced with fictional data.
+- **FR** — Cette démo est un clone anonymisé du site de production [orden.in.ua](https://orden.in.ua), réalisé par l'auteur pour le cabinet. Le contenu, les noms et les coordonnées ont été remplacés par des données fictives.
+- **DE** — Diese Demo ist ein anonymisierter Klon der Produktivseite [orden.in.ua](https://orden.in.ua), vom Autor für die Kanzlei entwickelt. Inhalte, Namen und Kontaktdaten wurden durch fiktive Daten ersetzt.
+
 ## Features
 - Landing page (hero, services, audience, process, cases, trust, reviews, contact form), service pages and a team page with an org chart.
 - Three languages: English at `/`, German at `/de`, French at `/fr` (`/team`, `/services/<slug>`), language switcher, `hreflang` alternates and a multilingual sitemap.
