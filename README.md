@@ -1,36 +1,49 @@
-# Atlas Law Group — Law Firm Website (Demo)
+# Atlas Law Group — Multilingual Law-Firm Website (Demo)
 
-**EN · FR · DE** — Next.js · TypeScript · Tailwind CSS · GSAP
+A production-style marketing website for a law firm in **English, German and French**, built with **Next.js, TypeScript, Tailwind CSS and GSAP**.
 
-> **English** — A demo marketing website for a law firm, in English, German and French. It is a portfolio example derived from a commercial project and is published with the permission of the law firm. “Atlas Law Group” is a fictional firm, not a real law practice. All names, phone numbers, addresses, e-mails, reviews, statistics and case results are fictional placeholders (marked “Sample data” on the site); no confidential or client data is included.
->
-> **Français** — Site vitrine de démonstration pour un cabinet d'avocats, en anglais, allemand et français. Exemple de portfolio issu d'un projet commercial, publié avec l'accord du cabinet. « Atlas Law Group » est un cabinet fictif, pas un vrai cabinet d'avocats. Tous les noms, numéros de téléphone, adresses, e-mails, avis, statistiques et résultats de dossiers sont fictifs (signalés « Données d'exemple » sur le site) ; aucune donnée confidentielle ou de clients n'est incluse.
->
-> **Deutsch** — Eine Demo-Website für eine Anwaltskanzlei auf Englisch, Deutsch und Französisch. Portfolio-Beispiel aus einem kommerziellen Projekt, mit Erlaubnis der Kanzlei veröffentlicht. „Atlas Law Group“ ist eine fiktive Kanzlei, keine echte Anwaltspraxis. Alle Namen, Telefonnummern, Adressen, E-Mail-Adressen, Bewertungen, Statistiken und Fallergebnisse sind frei erfunden (auf der Website als „Beispieldaten“ gekennzeichnet); es sind keine vertraulichen oder mandantenbezogenen Daten enthalten.
+> **Demo project.** "Atlas Law Group" is a fictional firm, not a real law practice. All names, phone numbers, addresses, e-mails, reviews, statistics and case results are fictional placeholders and are marked as sample data on the site. This website does not provide legal services or legal advice.
 
-## Permission and usage / Autorisation et utilisation / Erlaubnis und Nutzung
+## Why this is a separate clone
 
-- **EN** — Published for portfolio and evaluation purposes with the consent of the law firm. The code and content may be **viewed** (for example by prospective employers or clients). Copying, redistribution or commercial reuse requires the author's prior written permission. See [LICENSE](./LICENSE).
-- **FR** — Publié à des fins de portfolio et d'évaluation avec l'accord du cabinet. Le code et le contenu peuvent être **consultés** (par exemple par des employeurs ou clients potentiels). Toute copie, redistribution ou réutilisation commerciale requiert l'autorisation écrite préalable de l'auteur. Voir [LICENSE](./LICENSE).
-- **DE** — Zu Portfolio- und Bewertungszwecken mit Zustimmung der Kanzlei veröffentlicht. Code und Inhalte dürfen **eingesehen** werden (z. B. von potenziellen Arbeitgebern oder Kunden). Kopieren, Weitergabe oder kommerzielle Wiederverwendung bedürfen der vorherigen schriftlichen Genehmigung des Autors. Siehe [LICENSE](./LICENSE).
+This repository is an anonymised clone of a production website I built for a law firm ([orden.in.ua](https://orden.in.ua)).
 
-## Original project / Projet d'origine / Originalprojekt
+The original project belongs to the client and contains real names, contact details, case information and advertising identifiers, so its source code cannot be published. To be able to show my work, I created this separate demo:
 
-- **EN** — This demo is an anonymised clone of the production website [orden.in.ua](https://orden.in.ua), built by the author for the law firm. Content, names, contacts and structure details were replaced with fictional data.
-- **FR** — Cette démo est un clone anonymisé du site de production [orden.in.ua](https://orden.in.ua), réalisé par l'auteur pour le cabinet. Le contenu, les noms et les coordonnées ont été remplacés par des données fictives.
-- **DE** — Diese Demo ist ein anonymisierter Klon der Produktivseite [orden.in.ua](https://orden.in.ua), vom Autor für die Kanzlei entwickelt. Inhalte, Namen und Kontaktdaten wurden durch fiktive Daten ersetzt.
+- the structure and content were rewritten with fictional data and a different brand;
+- no client, case or confidential information is included, and no real tracking IDs are used;
+- German and French versions were added to demonstrate multilingual routing and SEO;
+- it is published with the permission of the law firm, for portfolio and evaluation purposes.
+
+## Legal and compliance notes
+
+The site was built with the legal side of a law-firm website in mind:
+
+- **Clear labelling.** Every page carries a visible notice that this is a fictional demo, and statistics, cases and reviews are labelled as sample data, so nobody can mistake it for a real practice or real client results.
+- **No confidential data.** No real clients, cases, contacts or credentials are in the code or in the git history.
+- **Consent-based tracking.** Google Ads tracking is off by default and activates only when the environment variables are set; the cookie banner updates Google Consent Mode.
+- **Privacy policy.** Available in all three languages as a generic GDPR-style sample (controller, legal bases, recipients, retention, data-subject rights). It is a template, not legal advice, and must be replaced by a policy reviewed by a qualified lawyer before real use.
+- **Not indexed.** Search engines are blocked by default (`NEXT_PUBLIC_INDEXABLE`), so the fictional firm does not appear in search results.
+- **Team page.** Uses placeholder profiles only.
 
 ## Features
-- Landing page (hero, services, audience, process, cases, trust, reviews, contact form), service pages and a team page with an org chart.
+
+- Landing page: hero, services, audience, process, cases, trust, reviews, contact form.
+- Service pages and a team page with an org chart.
 - Three languages: English at `/`, German at `/de`, French at `/fr` (`/team`, `/services/<slug>`), language switcher, `hreflang` alternates and a multilingual sitemap.
+- Privacy policy and thank-you page in all three languages.
 - Lead form with server-side validation (Zod), honeypot and rate limiting; notifications via Telegram bot and e-mail (Resend).
 - Cookie banner and Google Consent Mode defaults.
-- Optional Google Ads tracking (off by default): form-submission conversion on `/success` and site-wide click conversions for phone and messenger links.
-- SEO basics: metadata, canonical URLs, JSON-LD (`LegalService`, `Service`, `BreadcrumbList`), robots, sitemap.
+- Optional Google Ads tracking: form-submission conversion on the thank-you page and site-wide click conversions for phone and messenger links.
+- SEO: metadata, canonical URLs, JSON-LD (`LegalService`, `Service`, `BreadcrumbList`), robots, sitemap.
+- Scroll animations with GSAP, with `prefers-reduced-motion` support.
 
-The privacy policy (`/privacy`, `/de/privacy`, `/fr/privacy`) and the thank-you page (`/success`, `/de/success`, `/fr/success`) are available in all three languages. Every page carries a visible notice that this is a fictional demo project, and statistics, cases and reviews are labelled as sample data. The privacy policy is a generic GDPR-style sample, not legal advice.
+## Tech stack
+
+Next.js (App Router), TypeScript, Tailwind CSS, GSAP, Zod, Resend, deployed on Vercel.
 
 ## Getting started
+
 ```bash
 npm install
 cp example.env .env.local   # fill in only what you need
@@ -38,6 +51,7 @@ npm run dev
 ```
 
 ## Configuration
+
 Copy `example.env` to `.env.local`. Leave the advertising variables empty to disable tracking.
 
 | Variable | Purpose |
@@ -51,8 +65,13 @@ Copy `example.env` to `.env.local`. Leave the advertising variables empty to dis
 | `NEXT_PUBLIC_SITE_URL` | Public site URL |
 | `NEXT_PUBLIC_INDEXABLE` | Keep `false` for the demo (no indexing, empty sitemap); `true` only for a real site |
 
-## Content and languages
-- English copy and contact data: `src/lib/content.ts`; German: `src/lib/content.de.ts`; French: `src/lib/content.fr.ts`.
-- Interface strings for all languages: `src/lib/ui.ts`. Language helpers: `src/lib/i18n.ts`. SEO helpers: `src/lib/seo.ts`.
-- Page bodies shared by all languages: `src/components/pages/` (`HomeView`, `ServiceView`, `TeamView`, `LegalViews`).
-- Privacy policy and thank-you page texts: `src/lib/privacy.ts`; demo notice: `src/components/ui/DemoNotice.tsx`.
+## Project structure
+
+- `src/app` — routes for English (root), `/de` and `/fr`
+- `src/components` — sections, pages (`HomeView`, `ServiceView`, `TeamView`, `LegalViews`) and UI
+- `src/lib/content*.ts` — copy and contact data per language; `ui.ts` — interface strings
+- `src/lib/i18n.ts`, `seo.ts`, `privacy.ts` — language helpers, SEO helpers, privacy policy texts
+
+## Permission and usage
+
+Published for portfolio and evaluation purposes with the consent of the law firm. The code and content may be viewed (for example by prospective employers or clients). Copying, redistribution or commercial reuse requires the author's prior written permission. See [LICENSE](./LICENSE).
